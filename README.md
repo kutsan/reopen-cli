@@ -1,4 +1,4 @@
-<img width="100" src="https://github.com/kutsan/reopen-cli/raw/master/.github/assets/logo.png" alt="Logo" />
+<img width="100" src="https://github.com/kutsan/reopen-cli/raw/main/.github/assets/logo.png" alt="Logo" />
 
 # reopen-cli
 
